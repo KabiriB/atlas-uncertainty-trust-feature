@@ -1,0 +1,41 @@
+[
+  {
+    "city": "Accra",
+    "sample_n": 574,
+    "headline": "Uncertainty as ambivalence",
+    "short_read": "Accra’s trust pattern is not simply low trust. It is marked by unusually high mixed responses, especially around everyday and socially close actors.",
+    "key_signal": "Across valid responses about everyday and socially close actors, 42.9% expressed trust, while 37.6% were ambivalent.",
+    "interpretation": "Accra shows how uncertainty can appear as hesitation rather than outright distrust. Respondents often recognise social actors around them, but answer in mixed ways, suggesting that trust is conditional, relational and not easily reduced to a simple yes or no.",
+    "everyday_trust_pct": 42.9,
+    "everyday_ambivalent_pct": 37.6,
+    "formal_trust_pct": 28.8,
+    "formal_distrust_pct": 43.8,
+    "religious_traditional_trust_pct": 55.3
+  },
+  {
+    "city": "Johannesburg",
+    "sample_n": 513,
+    "headline": "Uncertainty as sharper distrust",
+    "short_read": "Johannesburg sits between Accra and Nairobi in many trust measures, but shows sharper distrust toward some authority structures.",
+    "key_signal": "Across valid responses about formal public authority, 40.7% expressed trust and 43.6% expressed distrust.",
+    "interpretation": "Johannesburg’s pattern suggests a more direct institutional strain. The city is not uniformly distrustful, but distrust is more visible around formal and religious or traditional authority domains than around everyday social actors.",
+    "everyday_trust_pct": 59.2,
+    "everyday_ambivalent_pct": 20.1,
+    "formal_trust_pct": 40.7,
+    "formal_distrust_pct": 43.6,
+    "religious_traditional_trust_pct": 41.1
+  },
+  {
+    "city": "Nairobi",
+    "sample_n": 536,
+    "headline": "Comparatively higher trust",
+    "short_read": "Nairobi reports higher trust across all three domains, especially everyday and religious or traditional authority.",
+    "key_signal": "Across valid responses, trust reached 72.6% for everyday and socially close actors and 76.3% for religious or traditional authority.",
+    "interpretation": "Nairobi’s pattern is comparatively more confident, but still layered. Formal public authority remains the least trusted domain, even where trust is otherwise higher. This matters because confidence in everyday life does not automatically translate into confidence in formal institutions.",
+    "everyday_trust_pct": 72.6,
+    "everyday_ambivalent_pct": 17.1,
+    "formal_trust_pct": 49.5,
+    "formal_distrust_pct": 37.7,
+    "religious_traditional_trust_pct": 76.3
+  }
+]

@@ -1,0 +1,113 @@
+City,Variable,Variable code,Category,Category order,N,Total N,Percent
+All cities,Gender,gender_summary,Female,1,804,1623,49.5
+All cities,Gender,gender_summary,Male,2,819,1623,50.5
+All cities,Age band,age_band,18–24,1,326,1623,20.1
+All cities,Age band,age_band,25–34,2,653,1623,40.2
+All cities,Age band,age_band,35–44,3,370,1623,22.8
+All cities,Age band,age_band,45–54,4,172,1623,10.6
+All cities,Age band,age_band,55–64,5,68,1623,4.2
+All cities,Age band,age_band,65+,6,34,1623,2.1
+All cities,Place of birth,born_in_country_group,Born in country of interview,1,1052,1623,64.8
+All cities,Place of birth,born_in_country_group,Born elsewhere,2,571,1623,35.2
+All cities,Education,education_group,Primary or less,1,582,1623,35.9
+All cities,Education,education_group,Secondary,2,697,1623,42.9
+All cities,Education,education_group,Tertiary or higher,3,220,1623,13.6
+All cities,Education,education_group,Other / not specified,4,124,1623,7.6
+All cities,Employment status,employment_group,Self-employed,1,584,1623,36.0
+All cities,Employment status,employment_group,Full-time work,2,246,1623,15.2
+All cities,Employment status,employment_group,Part-time / casual work,3,287,1623,17.7
+All cities,Employment status,employment_group,Unemployed,4,324,1623,20.0
+All cities,Employment status,employment_group,Student / homemaker / other,5,182,1623,11.2
+All cities,Housing type,housing_group,Formal dwelling,1,658,1623,40.5
+All cities,Housing type,housing_group,Room / shared / compound,2,558,1623,34.4
+All cities,Housing type,housing_group,Informal / self-built,3,374,1623,23.0
+All cities,Housing type,housing_group,Other / domestic quarters,4,33,1623,2.0
+All cities,Household size,household_size_group,1 person,1,422,1623,26.0
+All cities,Household size,household_size_group,2 people,2,339,1623,20.9
+All cities,Household size,household_size_group,3–4 people,3,550,1623,33.9
+All cities,Household size,household_size_group,5–6 people,4,216,1623,13.3
+All cities,Household size,household_size_group,7+ people,5,96,1623,5.9
+Accra,Gender,gender_summary,Female,1,290,574,50.5
+Accra,Gender,gender_summary,Male,2,284,574,49.5
+Accra,Age band,age_band,18–24,1,109,574,19.0
+Accra,Age band,age_band,25–34,2,217,574,37.8
+Accra,Age band,age_band,35–44,3,152,574,26.5
+Accra,Age band,age_band,45–54,4,64,574,11.1
+Accra,Age band,age_band,55–64,5,23,574,4.0
+Accra,Age band,age_band,65+,6,9,574,1.6
+Accra,Place of birth,born_in_country_group,Born in country of interview,1,370,574,64.5
+Accra,Place of birth,born_in_country_group,Born elsewhere,2,204,574,35.5
+Accra,Education,education_group,Primary or less,1,265,574,46.2
+Accra,Education,education_group,Secondary,2,244,574,42.5
+Accra,Education,education_group,Tertiary or higher,3,54,574,9.4
+Accra,Education,education_group,Other / not specified,4,11,574,1.9
+Accra,Employment status,employment_group,Self-employed,1,274,574,47.7
+Accra,Employment status,employment_group,Full-time work,2,82,574,14.3
+Accra,Employment status,employment_group,Part-time / casual work,3,98,574,17.1
+Accra,Employment status,employment_group,Unemployed,4,47,574,8.2
+Accra,Employment status,employment_group,Student / homemaker / other,5,73,574,12.7
+Accra,Housing type,housing_group,Formal dwelling,1,66,574,11.5
+Accra,Housing type,housing_group,Room / shared / compound,2,362,574,63.1
+Accra,Housing type,housing_group,Informal / self-built,3,141,574,24.6
+Accra,Housing type,housing_group,Other / domestic quarters,4,5,574,0.9
+Accra,Household size,household_size_group,1 person,1,159,574,27.7
+Accra,Household size,household_size_group,2 people,2,109,574,19.0
+Accra,Household size,household_size_group,3–4 people,3,185,574,32.2
+Accra,Household size,household_size_group,5–6 people,4,87,574,15.2
+Accra,Household size,household_size_group,7+ people,5,34,574,5.9
+Johannesburg,Gender,gender_summary,Female,1,249,513,48.5
+Johannesburg,Gender,gender_summary,Male,2,264,513,51.5
+Johannesburg,Age band,age_band,18–24,1,97,513,18.9
+Johannesburg,Age band,age_band,25–34,2,186,513,36.3
+Johannesburg,Age band,age_band,35–44,3,119,513,23.2
+Johannesburg,Age band,age_band,45–54,4,65,513,12.7
+Johannesburg,Age band,age_band,55–64,5,29,513,5.7
+Johannesburg,Age band,age_band,65+,6,17,513,3.3
+Johannesburg,Place of birth,born_in_country_group,Born in country of interview,1,312,513,60.8
+Johannesburg,Place of birth,born_in_country_group,Born elsewhere,2,201,513,39.2
+Johannesburg,Education,education_group,Primary or less,1,147,513,28.7
+Johannesburg,Education,education_group,Secondary,2,233,513,45.4
+Johannesburg,Education,education_group,Tertiary or higher,3,36,513,7.0
+Johannesburg,Education,education_group,Other / not specified,4,97,513,18.9
+Johannesburg,Employment status,employment_group,Self-employed,1,130,513,25.3
+Johannesburg,Employment status,employment_group,Full-time work,2,99,513,19.3
+Johannesburg,Employment status,employment_group,Part-time / casual work,3,66,513,12.9
+Johannesburg,Employment status,employment_group,Unemployed,4,168,513,32.7
+Johannesburg,Employment status,employment_group,Student / homemaker / other,5,50,513,9.7
+Johannesburg,Housing type,housing_group,Formal dwelling,1,262,513,51.1
+Johannesburg,Housing type,housing_group,Room / shared / compound,2,78,513,15.2
+Johannesburg,Housing type,housing_group,Informal / self-built,3,156,513,30.4
+Johannesburg,Housing type,housing_group,Other / domestic quarters,4,17,513,3.3
+Johannesburg,Household size,household_size_group,1 person,1,127,513,24.8
+Johannesburg,Household size,household_size_group,2 people,2,132,513,25.7
+Johannesburg,Household size,household_size_group,3–4 people,3,186,513,36.3
+Johannesburg,Household size,household_size_group,5–6 people,4,40,513,7.8
+Johannesburg,Household size,household_size_group,7+ people,5,28,513,5.5
+Nairobi,Gender,gender_summary,Female,1,265,536,49.4
+Nairobi,Gender,gender_summary,Male,2,271,536,50.6
+Nairobi,Age band,age_band,18–24,1,120,536,22.4
+Nairobi,Age band,age_band,25–34,2,250,536,46.6
+Nairobi,Age band,age_band,35–44,3,99,536,18.5
+Nairobi,Age band,age_band,45–54,4,43,536,8.0
+Nairobi,Age band,age_band,55–64,5,16,536,3.0
+Nairobi,Age band,age_band,65+,6,8,536,1.5
+Nairobi,Place of birth,born_in_country_group,Born in country of interview,1,370,536,69.0
+Nairobi,Place of birth,born_in_country_group,Born elsewhere,2,166,536,31.0
+Nairobi,Education,education_group,Primary or less,1,170,536,31.7
+Nairobi,Education,education_group,Secondary,2,220,536,41.0
+Nairobi,Education,education_group,Tertiary or higher,3,130,536,24.3
+Nairobi,Education,education_group,Other / not specified,4,16,536,3.0
+Nairobi,Employment status,employment_group,Self-employed,1,180,536,33.6
+Nairobi,Employment status,employment_group,Full-time work,2,65,536,12.1
+Nairobi,Employment status,employment_group,Part-time / casual work,3,123,536,22.9
+Nairobi,Employment status,employment_group,Unemployed,4,109,536,20.3
+Nairobi,Employment status,employment_group,Student / homemaker / other,5,59,536,11.0
+Nairobi,Housing type,housing_group,Formal dwelling,1,330,536,61.6
+Nairobi,Housing type,housing_group,Room / shared / compound,2,118,536,22.0
+Nairobi,Housing type,housing_group,Informal / self-built,3,77,536,14.4
+Nairobi,Housing type,housing_group,Other / domestic quarters,4,11,536,2.1
+Nairobi,Household size,household_size_group,1 person,1,136,536,25.4
+Nairobi,Household size,household_size_group,2 people,2,98,536,18.3
+Nairobi,Household size,household_size_group,3–4 people,3,179,536,33.4
+Nairobi,Household size,household_size_group,5–6 people,4,89,536,16.6
+Nairobi,Household size,household_size_group,7+ people,5,34,536,6.3

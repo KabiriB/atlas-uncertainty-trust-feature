@@ -1,0 +1,12 @@
+# Raw/private data - do not publish
+raw_data.csv
+*.xlsx
+*.xls
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
